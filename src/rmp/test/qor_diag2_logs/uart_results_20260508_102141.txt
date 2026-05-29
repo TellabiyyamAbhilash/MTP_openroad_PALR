@@ -1,0 +1,6 @@
+
+============================================= SUMMARY UART RESULTS =============================================
+seed  pct  iters  wns_before_ps  wns_after_ps  wns_delta_ps  tns_before_ps  tns_after_ps  tns_delta_ps  viols_before  viols_after  viols_delta  sa_changed  elapsed_ms
+50    5    50     -205.4380      -205.4380     0.0000        -13267.4280    -13267.4280   0.0000        93            93           0            NO          9513
+
+Mean over 1 runs: WNS delta = +0.0000 ps | TNS delta = +0.0000 ps | FEP delta = +0.0 | SA changed = 0/1 (0%)

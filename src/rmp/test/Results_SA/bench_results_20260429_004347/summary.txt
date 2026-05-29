@@ -1,0 +1,5 @@
+Benchmark completed: Wed Apr 29 12:58:12 AM IST 2026
+OpenROAD: /home/t-abhilash/Desktop/openRoad/OpenROAD/build/bin/openroad
+Mode: quick  Designs: gcd
+
+See results.csv for all raw data.

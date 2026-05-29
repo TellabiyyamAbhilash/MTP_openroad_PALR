@@ -1,0 +1,9 @@
+==========================================
+       PRE-REPAIR TIMING SUMMARY          
+==========================================
+WNS (Worst Negative Slack): -58.639 ns
+TNS (Total Negative Slack): -238.403 ns
+Total Failing Endpoints   : 0
+==========================================
+
+No setup timing violations found. TIMING MET!

@@ -1,0 +1,8 @@
+
+============================================= SUMMARY SASC_TOP RESULTS =============================================
+seed  pct  iters  wns_before_ps  wns_after_ps  wns_delta_ps  tns_before_ps  tns_after_ps  tns_delta_ps  viols_before  viols_after  viols_delta  sa_changed  elapsed_ms
+2345  10   1000   -423.5547      -406.2318     17.3229       -37851.3221    -38569.0875   -717.7654     136           136          0            YES         2686754
+2345  15   1000   -423.5547      -403.0022     20.5524       -37851.3221    -38703.3836   -852.0615     136           136          0            YES         2666914
+2345  20   1000   -423.5547      -413.0616     10.4931       -37851.3221    -37868.7872   -17.4651      136           136          0            YES         3631356
+
+Mean over 3 runs: WNS delta = +16.1228 ps | TNS delta = -529.0973 ps | FEP delta = +0.0 | SA changed = 3/3 (100%)

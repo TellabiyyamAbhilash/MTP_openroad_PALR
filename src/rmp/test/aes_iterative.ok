@@ -1,0 +1,26 @@
+[INFO ODB-0227] LEF file: ./Nangate45/Nangate45.lef, created 22 layers, 27 vias, 135 library cells
+[INFO ODB-0227] LEF file: ./Nangate45/Nangate45_stdcell.lef, created 135 library cells
+[WARNING STA-0441] set_input_delay relative to a clock defined on the same port/pin not allowed.
+-- Before --
+
+wns max -0.37
+tns max -83.81
+Violating endpoints count: 384
+-- After restructure_iterative --
+
+[INFO RMP-0204] Iterative: 384 violating endpoints.
+[WARNING CUT-0021] Leakage power doesn't exist for cell LOGIC0_X1
+[WARNING CUT-0021] Leakage power doesn't exist for cell LOGIC1_X1
+Derived GENLIB library "NangateOpenCellLibrary" with 92 gates.
+The cell delays are multiplied by the factor: <num_fanins> ^ (0.20).
+[INFO RMP-0201] Iterative: start. initial worst_slack = -9.2674923e-10
+The cell delays are multiplied by the factor: <num_fanins> ^ (0.20).
+The cell delays are multiplied by the factor: <num_fanins> ^ (0.20).
+The cell delays are multiplied by the factor: <num_fanins> ^ (0.20).
+The cell delays are multiplied by the factor: <num_fanins> ^ (0.20).
+The cell delays are multiplied by the factor: <num_fanins> ^ (0.20).
+The cell delays are multiplied by the factor: <num_fanins> ^ (0.20).
+[INFO RMP-0203] Iterative: done. final worst_slack = -8.865553e-10
+wns max -0.89
+tns max -230.24
+Violating endpoints count: 387

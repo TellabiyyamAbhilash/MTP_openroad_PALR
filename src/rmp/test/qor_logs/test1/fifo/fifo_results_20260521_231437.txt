@@ -1,0 +1,6 @@
+
+============================================= SUMMARY FIFO RESULTS =============================================
+seed  pct  iters  wns_before_ps  wns_after_ps  wns_delta_ps  tns_before_ps  tns_after_ps  tns_delta_ps  viols_before  viols_after  viols_delta  sa_changed  elapsed_ms
+2345  20   1000   -538.8484      -535.1127     3.7357        -432592.2873   -433802.1427  -1209.8553    1094          1094         0            YES         162740500
+
+Mean over 1 runs: WNS delta = +3.7357 ps | TNS delta = -1209.8553 ps | FEP delta = +0.0 | SA changed = 1/1 (100%)

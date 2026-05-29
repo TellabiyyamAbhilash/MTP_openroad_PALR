@@ -1,0 +1,8 @@
+
+============================================= SUMMARY I2C_MASTER_TOP RESULTS =============================================
+seed  pct  iters  wns_before_ps  wns_after_ps  wns_delta_ps  tns_before_ps  tns_after_ps  tns_delta_ps  viols_before  viols_after  viols_delta  sa_changed  elapsed_ms
+2345  10   1000   -476.0828      -438.6159     37.4669       -70516.9114    -68097.8545   2419.0570     277           212          -65          YES         4861366
+2345  15   1000   -476.0828      -443.5496     32.5332       -70516.9114    -67831.8770   2685.0344     277           212          -65          YES         5567690
+2345  20   1000   -476.0828      -413.6699     62.4129       -70516.9114    -67294.2591   3222.6524     277           212          -65          YES         5910911
+
+Mean over 3 runs: WNS delta = +44.1377 ps | TNS delta = +2775.5813 ps | FEP delta = -65.0 | SA changed = 3/3 (100%)

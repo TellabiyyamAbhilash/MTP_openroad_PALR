@@ -1,0 +1,3 @@
+exp_group,design,method,seed,iters,initial_ops,revert_after,corner,temp_mode,baseline_wns_ps,baseline_tns_ps,final_wns_ps,final_tns_ps,runtime_ms,wns_delta_pct,tns_delta_pct,status
+E1_seed,gcd,original,42,90,5,none,fast,n/a,-430.88,-15641.01,-81.51,-2088.64,16737,81.1,86.6,ok
+E1_seed,gcd,improved,42,90,5,none,fast,auto,-430.88,-15641.01,-178.77,-5976.15,15538,58.5,61.8,ok

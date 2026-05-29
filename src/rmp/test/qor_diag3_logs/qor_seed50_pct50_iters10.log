@@ -1,0 +1,194 @@
+OpenROAD 26Q2-565-g927ca5dfef 
+Features included (+) or not (-): +GPU +GUI +Python
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+[WARNING STA-1212] ./asap7/asap7sc7p5t_SIMPLE_RVT_SS_nldm_211120.lib.gz line 13156, timing group from output port.
+[WARNING STA-1212] ./asap7/asap7sc7p5t_SIMPLE_RVT_SS_nldm_211120.lib.gz line 13189, timing group from output port.
+[WARNING STA-1212] ./asap7/asap7sc7p5t_SIMPLE_RVT_SS_nldm_211120.lib.gz line 13222, timing group from output port.
+[WARNING STA-1212] ./asap7/asap7sc7p5t_SIMPLE_RVT_SS_nldm_211120.lib.gz line 13255, timing group from output port.
+[WARNING STA-1212] ./asap7/asap7sc7p5t_SIMPLE_RVT_SS_nldm_211120.lib.gz line 13288, timing group from output port.
+[WARNING STA-1212] ./asap7/asap7sc7p5t_SIMPLE_RVT_SS_nldm_211120.lib.gz line 13321, timing group from output port.
+[WARNING STA-1212] ./asap7/asap7sc7p5t_SIMPLE_RVT_SS_nldm_211120.lib.gz line 13354, timing group from output port.
+[WARNING STA-1212] ./asap7/asap7sc7p5t_SIMPLE_RVT_SS_nldm_211120.lib.gz line 14748, timing group from output port.
+[WARNING STA-1212] ./asap7/asap7sc7p5t_SIMPLE_RVT_SS_nldm_211120.lib.gz line 14781, timing group from output port.
+[WARNING STA-1212] ./asap7/asap7sc7p5t_SIMPLE_RVT_SS_nldm_211120.lib.gz line 14814, timing group from output port.
+[WARNING STA-1212] ./asap7/asap7sc7p5t_SIMPLE_RVT_FF_nldm_211120.lib.gz line 13178, timing group from output port.
+[WARNING STA-1212] ./asap7/asap7sc7p5t_SIMPLE_RVT_FF_nldm_211120.lib.gz line 13211, timing group from output port.
+[WARNING STA-1212] ./asap7/asap7sc7p5t_SIMPLE_RVT_FF_nldm_211120.lib.gz line 13244, timing group from output port.
+[WARNING STA-1212] ./asap7/asap7sc7p5t_SIMPLE_RVT_FF_nldm_211120.lib.gz line 13277, timing group from output port.
+[WARNING STA-1212] ./asap7/asap7sc7p5t_SIMPLE_RVT_FF_nldm_211120.lib.gz line 13310, timing group from output port.
+[WARNING STA-1212] ./asap7/asap7sc7p5t_SIMPLE_RVT_FF_nldm_211120.lib.gz line 13343, timing group from output port.
+[WARNING STA-1212] ./asap7/asap7sc7p5t_SIMPLE_RVT_FF_nldm_211120.lib.gz line 13376, timing group from output port.
+[WARNING STA-1212] ./asap7/asap7sc7p5t_SIMPLE_RVT_FF_nldm_211120.lib.gz line 14772, timing group from output port.
+[WARNING STA-1212] ./asap7/asap7sc7p5t_SIMPLE_RVT_FF_nldm_211120.lib.gz line 14805, timing group from output port.
+[WARNING STA-1212] ./asap7/asap7sc7p5t_SIMPLE_RVT_FF_nldm_211120.lib.gz line 14838, timing group from output port.
+[INFO ODB-0227] LEF file: ./asap7/asap7_tech_1x_201209.lef, created 30 layers, 9 vias
+[INFO ODB-0227] LEF file: ./asap7/asap7sc7p5t_28_R_1x_220121a.lef, created 212 library cells
+[INFO ODB-0128] Design: uart
+[INFO ODB-0130]     Created 46 pins.
+[INFO ODB-0131]     Created 2077 components and 6983 component-terminals.
+[INFO ODB-0132]     Created 2 special nets and 4154 connections.
+[INFO ODB-0133]     Created 930 nets and 2822 connections.
+===== BASELINE (post-CTS pre-repair, before resynth_annealing) =====
+  WNS  =    -101.7451 ps   (-1.01745e-10 s)
+  TNS  =   -6876.6077 ps   (-6.87661e-09 s)
+  FEPs =           91        (Failing Endpoints)
+
+>>> Removing any existing fillers before annealing...
+
+
+>>> Running: resynth_annealing -percentage 50 -corner slow -seed 50 -iters 10
+
+[INFO RMP-0236] Percentage filter: keeping top 50% = 39/78 most-violating endpoints (slack cutoff: -8.826467e-11)
+[INFO RMP-0059] Resynthesis start: WNS=-1.01745e-10 TNS=-6.87661e-09 viol=91/101 original_composite=-1.928554e-09
+[INFO RMP-0221] Post-PnR capabilities: placement-legalizer=available, parasitic-estimator=available, wire-cap=0.0860 fF/um
+[INFO RMP-0224] SA evaluation: SPEF parasitics kept for existing nets; new-cell nets estimated incrementally per candidate (wire cap=0.0860 fF/um).
+Derived GENLIB library "asap7sc7p5t_AO_RVT_SS_nldm_211120" with 169 gates.
+[DEBUG RMP-annealing] Evaluating baseline from current (original) design state
+[INFO RMP-0060] Baseline (original design): composite=-1.928554e-09, WNS=-1.01745e-10 TNS=-6.87661e-09 viol=91/101
+[DEBUG RMP-annealing] Generating and evaluating the initial random solution
+[DEBUG RMP-sa_eval] parasitics: incremental guard active
+[DEBUG RMP-sa_eval] Cone delay budget: min_required=2.988375e-10s  max_arrival=1.649968e-10s  budget_s=1.338408e-10  liberty_scale=1.000000e-12  budget_genlib=133.8408  cone_inputs=99  cone_outputs=39  (positive — ABC has real timing headroom)
+[DEBUG RMP-sa_eval] AIG cone: depth=11  nodes=486  inputs=99  outputs=216
+[DEBUG RMP-sa_eval] AIG post-op: depth=13  nodes=396  (depth_delta=2 vs pre-op)
+[DEBUG RMP-sa_eval] Real-timing GENLIB: name="./asap7/asap7sc7p5t_AO_RVT_SS_nldm_211120.lib.genlib" gates=77 inv_delay_max=18.1100 (GENLIB units)  budget_genlib=133.8408 (GENLIB units)
+[DEBUG RMP-sa_eval] GENLIB timing: inv_delay=18.1100  min_2input_delay=25.1400  budget=133.8408  max_gate_levels_in_budget=5  aig_depth=11  UNACHIEVABLE (AIG needs 3x more levels than budget allows — ABC will fall back to depth-only mapping and likely regress WNS)
+[DEBUG RMP-sa_eval] Abc_NtkMap: nodes_before=396  nodes_after=383  delta=-13
+[DEBUG RMP-sa_eval] legalize: incremental DPL for 383 new cell(s)
+[DEBUG RMP-sa_eval] parasitics: updating (0 degenerate net(s) skipped)
+[DEBUG RMP-sa_eval] eval result: composite=-2.357482e-09  WNS=-5.11811e-10 TNS=-2.59278e-08 viol=91/101  ops=10  new_cells=383  dpl_failures=0
+[INFO RMP-0052] Resynthesis: starting simulated annealing
+[INFO RMP-0053] Initial temp: 4.2893e-10, cooling α: 0.5550, revert_after: 10, initial composite: -2.357482e-09, WNS=-5.11811e-10 TNS=-2.59278e-08 viol=91/101
+[DEBUG RMP-sa_eval] parasitics: incremental guard active
+[DEBUG RMP-sa_eval] Cone delay budget: min_required=2.988375e-10s  max_arrival=1.649968e-10s  budget_s=1.338408e-10  liberty_scale=1.000000e-12  budget_genlib=133.8408  cone_inputs=99  cone_outputs=39  (positive — ABC has real timing headroom)
+[DEBUG RMP-sa_eval] AIG cone: depth=11  nodes=486  inputs=99  outputs=216
+[DEBUG RMP-sa_eval] AIG post-op: depth=12  nodes=385  (depth_delta=1 vs pre-op)
+[DEBUG RMP-sa_eval] Real-timing GENLIB: name="./asap7/asap7sc7p5t_AO_RVT_SS_nldm_211120.lib.genlib" gates=77 inv_delay_max=18.1100 (GENLIB units)  budget_genlib=133.8408 (GENLIB units)
+[DEBUG RMP-sa_eval] GENLIB timing: inv_delay=18.1100  min_2input_delay=25.1400  budget=133.8408  max_gate_levels_in_budget=5  aig_depth=11  UNACHIEVABLE (AIG needs 3x more levels than budget allows — ABC will fall back to depth-only mapping and likely regress WNS)
+[DEBUG RMP-sa_eval] Abc_NtkMap: nodes_before=385  nodes_after=380  delta=-5
+[DEBUG RMP-sa_eval] legalize: incremental DPL for 380 new cell(s)
+[DEBUG RMP-sa_eval] parasitics: updating (0 degenerate net(s) skipped)
+[DEBUG RMP-sa_eval] eval result: composite=-2.327876e-09  WNS=-4.79829e-10 TNS=-2.83277e-08 viol=91/101  ops=9  new_cells=380  dpl_failures=0
+[DEBUG RMP-annealing] Rejecting catastrophic WNS regression: WNS_new=-4.7982923e-10 (spef_ref=-1.0174511e-10, limit -5.0872556e-11)
+[DEBUG RMP-sa_eval] parasitics: incremental guard active
+[DEBUG RMP-sa_eval] Cone delay budget: min_required=2.988375e-10s  max_arrival=1.649968e-10s  budget_s=1.338408e-10  liberty_scale=1.000000e-12  budget_genlib=133.8408  cone_inputs=99  cone_outputs=39  (positive — ABC has real timing headroom)
+[DEBUG RMP-sa_eval] AIG cone: depth=11  nodes=486  inputs=99  outputs=216
+[DEBUG RMP-sa_eval] AIG post-op: depth=12  nodes=385  (depth_delta=1 vs pre-op)
+[DEBUG RMP-sa_eval] Real-timing GENLIB: name="./asap7/asap7sc7p5t_AO_RVT_SS_nldm_211120.lib.genlib" gates=77 inv_delay_max=18.1100 (GENLIB units)  budget_genlib=133.8408 (GENLIB units)
+[DEBUG RMP-sa_eval] GENLIB timing: inv_delay=18.1100  min_2input_delay=25.1400  budget=133.8408  max_gate_levels_in_budget=5  aig_depth=11  UNACHIEVABLE (AIG needs 3x more levels than budget allows — ABC will fall back to depth-only mapping and likely regress WNS)
+[DEBUG RMP-sa_eval] Abc_NtkMap: nodes_before=385  nodes_after=380  delta=-5
+[DEBUG RMP-sa_eval] legalize: incremental DPL for 380 new cell(s)
+[DEBUG RMP-sa_eval] parasitics: updating (0 degenerate net(s) skipped)
+[DEBUG RMP-sa_eval] eval result: composite=-2.327876e-09  WNS=-4.79829e-10 TNS=-2.83277e-08 viol=91/101  ops=9  new_cells=380  dpl_failures=0
+[DEBUG RMP-annealing] Rejecting catastrophic WNS regression: WNS_new=-4.7982923e-10 (spef_ref=-1.0174511e-10, limit -5.0872556e-11)
+[DEBUG RMP-sa_eval] parasitics: incremental guard active
+[DEBUG RMP-sa_eval] Cone delay budget: min_required=2.988375e-10s  max_arrival=1.649968e-10s  budget_s=1.338408e-10  liberty_scale=1.000000e-12  budget_genlib=133.8408  cone_inputs=99  cone_outputs=39  (positive — ABC has real timing headroom)
+[DEBUG RMP-sa_eval] AIG cone: depth=11  nodes=486  inputs=99  outputs=216
+[DEBUG RMP-sa_eval] AIG post-op: depth=12  nodes=382  (depth_delta=1 vs pre-op)
+[DEBUG RMP-sa_eval] Real-timing GENLIB: name="./asap7/asap7sc7p5t_AO_RVT_SS_nldm_211120.lib.genlib" gates=77 inv_delay_max=18.1100 (GENLIB units)  budget_genlib=133.8408 (GENLIB units)
+[DEBUG RMP-sa_eval] GENLIB timing: inv_delay=18.1100  min_2input_delay=25.1400  budget=133.8408  max_gate_levels_in_budget=5  aig_depth=11  UNACHIEVABLE (AIG needs 3x more levels than budget allows — ABC will fall back to depth-only mapping and likely regress WNS)
+[DEBUG RMP-sa_eval] Abc_NtkMap: nodes_before=382  nodes_after=391  delta=9
+[DEBUG RMP-sa_eval] legalize: incremental DPL for 391 new cell(s)
+[DEBUG RMP-sa_eval] parasitics: updating (0 degenerate net(s) skipped)
+[DEBUG RMP-sa_eval] eval result: composite=-2.563278e-09  WNS=-7.02273e-10 TNS=-4.1415e-08 viol=91/101  ops=10  new_cells=391  dpl_failures=0
+[DEBUG RMP-annealing] Rejecting catastrophic WNS regression: WNS_new=-7.0227335e-10 (spef_ref=-1.0174511e-10, limit -5.0872556e-11)
+[DEBUG RMP-sa_eval] parasitics: incremental guard active
+[DEBUG RMP-sa_eval] Cone delay budget: min_required=2.988375e-10s  max_arrival=1.649968e-10s  budget_s=1.338408e-10  liberty_scale=1.000000e-12  budget_genlib=133.8408  cone_inputs=99  cone_outputs=39  (positive — ABC has real timing headroom)
+[DEBUG RMP-sa_eval] AIG cone: depth=11  nodes=486  inputs=99  outputs=216
+[DEBUG RMP-sa_eval] AIG post-op: depth=13  nodes=388  (depth_delta=2 vs pre-op)
+[DEBUG RMP-sa_eval] Real-timing GENLIB: name="./asap7/asap7sc7p5t_AO_RVT_SS_nldm_211120.lib.genlib" gates=77 inv_delay_max=18.1100 (GENLIB units)  budget_genlib=133.8408 (GENLIB units)
+[DEBUG RMP-sa_eval] GENLIB timing: inv_delay=18.1100  min_2input_delay=25.1400  budget=133.8408  max_gate_levels_in_budget=5  aig_depth=11  UNACHIEVABLE (AIG needs 3x more levels than budget allows — ABC will fall back to depth-only mapping and likely regress WNS)
+[DEBUG RMP-sa_eval] Abc_NtkMap: nodes_before=388  nodes_after=381  delta=-7
+[DEBUG RMP-sa_eval] legalize: incremental DPL for 381 new cell(s)
+[DEBUG RMP-sa_eval] parasitics: updating (0 degenerate net(s) skipped)
+[DEBUG RMP-sa_eval] eval result: composite=-2.341890e-09  WNS=-4.92406e-10 TNS=-2.97786e-08 viol=91/101  ops=11  new_cells=381  dpl_failures=0
+[DEBUG RMP-annealing] Rejecting catastrophic WNS regression: WNS_new=-4.9240634e-10 (spef_ref=-1.0174511e-10, limit -5.0872556e-11)
+[DEBUG RMP-sa_eval] parasitics: incremental guard active
+[DEBUG RMP-sa_eval] Cone delay budget: min_required=2.988375e-10s  max_arrival=1.649968e-10s  budget_s=1.338408e-10  liberty_scale=1.000000e-12  budget_genlib=133.8408  cone_inputs=99  cone_outputs=39  (positive — ABC has real timing headroom)
+[DEBUG RMP-sa_eval] AIG cone: depth=11  nodes=486  inputs=99  outputs=216
+[DEBUG RMP-sa_eval] AIG post-op: depth=12  nodes=383  (depth_delta=1 vs pre-op)
+[DEBUG RMP-sa_eval] Real-timing GENLIB: name="./asap7/asap7sc7p5t_AO_RVT_SS_nldm_211120.lib.genlib" gates=77 inv_delay_max=18.1100 (GENLIB units)  budget_genlib=133.8408 (GENLIB units)
+[DEBUG RMP-sa_eval] GENLIB timing: inv_delay=18.1100  min_2input_delay=25.1400  budget=133.8408  max_gate_levels_in_budget=5  aig_depth=11  UNACHIEVABLE (AIG needs 3x more levels than budget allows — ABC will fall back to depth-only mapping and likely regress WNS)
+[DEBUG RMP-sa_eval] Abc_NtkMap: nodes_before=383  nodes_after=408  delta=25
+[DEBUG RMP-sa_eval] legalize: incremental DPL for 408 new cell(s)
+[DEBUG RMP-sa_eval] parasitics: updating (0 degenerate net(s) skipped)
+[DEBUG RMP-sa_eval] eval result: composite=-2.328706e-09  WNS=-4.80351e-10 TNS=-2.86394e-08 viol=91/101  ops=10  new_cells=408  dpl_failures=0
+[DEBUG RMP-annealing] Rejecting catastrophic WNS regression: WNS_new=-4.8035065e-10 (spef_ref=-1.0174511e-10, limit -5.0872556e-11)
+[DEBUG RMP-sa_eval] parasitics: incremental guard active
+[DEBUG RMP-sa_eval] Cone delay budget: min_required=2.988375e-10s  max_arrival=1.649968e-10s  budget_s=1.338408e-10  liberty_scale=1.000000e-12  budget_genlib=133.8408  cone_inputs=99  cone_outputs=39  (positive — ABC has real timing headroom)
+[DEBUG RMP-sa_eval] AIG cone: depth=11  nodes=486  inputs=99  outputs=216
+[DEBUG RMP-sa_eval] AIG post-op: depth=14  nodes=584  (depth_delta=3 vs pre-op)
+[DEBUG RMP-sa_eval] Real-timing GENLIB: name="./asap7/asap7sc7p5t_AO_RVT_SS_nldm_211120.lib.genlib" gates=77 inv_delay_max=18.1100 (GENLIB units)  budget_genlib=133.8408 (GENLIB units)
+[DEBUG RMP-sa_eval] GENLIB timing: inv_delay=18.1100  min_2input_delay=25.1400  budget=133.8408  max_gate_levels_in_budget=5  aig_depth=11  UNACHIEVABLE (AIG needs 3x more levels than budget allows — ABC will fall back to depth-only mapping and likely regress WNS)
+[DEBUG RMP-sa_eval] Abc_NtkMap: nodes_before=394  nodes_after=406  delta=12
+[DEBUG RMP-sa_eval] legalize: incremental DPL for 406 new cell(s)
+[DEBUG RMP-sa_eval] parasitics: updating (0 degenerate net(s) skipped)
+[DEBUG RMP-sa_eval] eval result: composite=-2.255851e-09  WNS=-4.11569e-10 TNS=-2.45253e-08 viol=91/101  ops=10  new_cells=406  dpl_failures=0
+[DEBUG RMP-annealing] Rejecting catastrophic WNS regression: WNS_new=-4.115685e-10 (spef_ref=-1.0174511e-10, limit -5.0872556e-11)
+[DEBUG RMP-sa_eval] parasitics: incremental guard active
+[DEBUG RMP-sa_eval] Cone delay budget: min_required=2.988375e-10s  max_arrival=1.649968e-10s  budget_s=1.338408e-10  liberty_scale=1.000000e-12  budget_genlib=133.8408  cone_inputs=99  cone_outputs=39  (positive — ABC has real timing headroom)
+[DEBUG RMP-sa_eval] AIG cone: depth=11  nodes=486  inputs=99  outputs=216
+[DEBUG RMP-sa_eval] AIG post-op: depth=12  nodes=385  (depth_delta=1 vs pre-op)
+[DEBUG RMP-sa_eval] Real-timing GENLIB: name="./asap7/asap7sc7p5t_AO_RVT_SS_nldm_211120.lib.genlib" gates=77 inv_delay_max=18.1100 (GENLIB units)  budget_genlib=133.8408 (GENLIB units)
+[DEBUG RMP-sa_eval] GENLIB timing: inv_delay=18.1100  min_2input_delay=25.1400  budget=133.8408  max_gate_levels_in_budget=5  aig_depth=11  UNACHIEVABLE (AIG needs 3x more levels than budget allows — ABC will fall back to depth-only mapping and likely regress WNS)
+[DEBUG RMP-sa_eval] Abc_NtkMap: nodes_before=385  nodes_after=380  delta=-5
+[DEBUG RMP-sa_eval] legalize: incremental DPL for 380 new cell(s)
+[DEBUG RMP-sa_eval] parasitics: updating (0 degenerate net(s) skipped)
+[DEBUG RMP-sa_eval] eval result: composite=-2.327876e-09  WNS=-4.79829e-10 TNS=-2.83277e-08 viol=91/101  ops=9  new_cells=380  dpl_failures=0
+[DEBUG RMP-annealing] Rejecting catastrophic WNS regression: WNS_new=-4.7982923e-10 (spef_ref=-1.0174511e-10, limit -5.0872556e-11)
+[DEBUG RMP-sa_eval] parasitics: incremental guard active
+[DEBUG RMP-sa_eval] Cone delay budget: min_required=2.988375e-10s  max_arrival=1.649968e-10s  budget_s=1.338408e-10  liberty_scale=1.000000e-12  budget_genlib=133.8408  cone_inputs=99  cone_outputs=39  (positive — ABC has real timing headroom)
+[DEBUG RMP-sa_eval] AIG cone: depth=11  nodes=486  inputs=99  outputs=216
+[DEBUG RMP-sa_eval] AIG post-op: depth=12  nodes=392  (depth_delta=1 vs pre-op)
+[DEBUG RMP-sa_eval] Real-timing GENLIB: name="./asap7/asap7sc7p5t_AO_RVT_SS_nldm_211120.lib.genlib" gates=77 inv_delay_max=18.1100 (GENLIB units)  budget_genlib=133.8408 (GENLIB units)
+[DEBUG RMP-sa_eval] GENLIB timing: inv_delay=18.1100  min_2input_delay=25.1400  budget=133.8408  max_gate_levels_in_budget=5  aig_depth=11  UNACHIEVABLE (AIG needs 3x more levels than budget allows — ABC will fall back to depth-only mapping and likely regress WNS)
+[DEBUG RMP-sa_eval] Abc_NtkMap: nodes_before=392  nodes_after=392  delta=0
+[DEBUG RMP-sa_eval] legalize: incremental DPL for 392 new cell(s)
+[DEBUG RMP-sa_eval] parasitics: updating (0 degenerate net(s) skipped)
+[DEBUG RMP-sa_eval] eval result: composite=-2.317014e-09  WNS=-4.7262e-10 TNS=-2.46374e-08 viol=91/101  ops=11  new_cells=392  dpl_failures=0
+[DEBUG RMP-annealing] Rejecting catastrophic WNS regression: WNS_new=-4.7262044e-10 (spef_ref=-1.0174511e-10, limit -5.0872556e-11)
+[DEBUG RMP-sa_eval] parasitics: incremental guard active
+[DEBUG RMP-sa_eval] Cone delay budget: min_required=2.988375e-10s  max_arrival=1.649968e-10s  budget_s=1.338408e-10  liberty_scale=1.000000e-12  budget_genlib=133.8408  cone_inputs=99  cone_outputs=39  (positive — ABC has real timing headroom)
+[DEBUG RMP-sa_eval] AIG cone: depth=11  nodes=486  inputs=99  outputs=216
+[DEBUG RMP-sa_eval] AIG post-op: depth=14  nodes=397  (depth_delta=3 vs pre-op)
+[DEBUG RMP-sa_eval] Real-timing GENLIB: name="./asap7/asap7sc7p5t_AO_RVT_SS_nldm_211120.lib.genlib" gates=77 inv_delay_max=18.1100 (GENLIB units)  budget_genlib=133.8408 (GENLIB units)
+[DEBUG RMP-sa_eval] GENLIB timing: inv_delay=18.1100  min_2input_delay=25.1400  budget=133.8408  max_gate_levels_in_budget=5  aig_depth=11  UNACHIEVABLE (AIG needs 3x more levels than budget allows — ABC will fall back to depth-only mapping and likely regress WNS)
+[DEBUG RMP-sa_eval] Abc_NtkMap: nodes_before=397  nodes_after=379  delta=-18
+[DEBUG RMP-sa_eval] legalize: incremental DPL for 379 new cell(s)
+[DEBUG RMP-sa_eval] parasitics: updating (0 degenerate net(s) skipped)
+[DEBUG RMP-sa_eval] eval result: composite=-2.334052e-09  WNS=-4.83594e-10 TNS=-3.07627e-08 viol=91/101  ops=11  new_cells=379  dpl_failures=0
+[DEBUG RMP-annealing] Rejecting catastrophic WNS regression: WNS_new=-4.8359433e-10 (spef_ref=-1.0174511e-10, limit -5.0872556e-11)
+[INFO RMP-0054] Iter 10/10 T=2.1446e-12 best composite=-1.928554e-09 best WNS=-1.0174511e-10
+[DEBUG RMP-sa_eval] parasitics: incremental guard active
+[DEBUG RMP-sa_eval] Cone delay budget: min_required=2.988375e-10s  max_arrival=1.649968e-10s  budget_s=1.338408e-10  liberty_scale=1.000000e-12  budget_genlib=133.8408  cone_inputs=99  cone_outputs=39  (positive — ABC has real timing headroom)
+[DEBUG RMP-sa_eval] AIG cone: depth=11  nodes=486  inputs=99  outputs=216
+[DEBUG RMP-sa_eval] AIG post-op: depth=12  nodes=371  (depth_delta=1 vs pre-op)
+[DEBUG RMP-sa_eval] Real-timing GENLIB: name="./asap7/asap7sc7p5t_AO_RVT_SS_nldm_211120.lib.genlib" gates=77 inv_delay_max=18.1100 (GENLIB units)  budget_genlib=133.8408 (GENLIB units)
+[DEBUG RMP-sa_eval] GENLIB timing: inv_delay=18.1100  min_2input_delay=25.1400  budget=133.8408  max_gate_levels_in_budget=5  aig_depth=11  UNACHIEVABLE (AIG needs 3x more levels than budget allows — ABC will fall back to depth-only mapping and likely regress WNS)
+[DEBUG RMP-sa_eval] Abc_NtkMap: nodes_before=371  nodes_after=396  delta=25
+[DEBUG RMP-sa_eval] legalize: incremental DPL for 396 new cell(s)
+[DEBUG RMP-sa_eval] parasitics: updating (0 degenerate net(s) skipped)
+[DEBUG RMP-sa_eval] eval result: composite=-2.422814e-09  WNS=-5.67503e-10 TNS=-3.56642e-08 viol=91/101  ops=10  new_cells=396  dpl_failures=0
+[DEBUG RMP-annealing] Rejecting catastrophic WNS regression: WNS_new=-5.675031e-10 (spef_ref=-1.0174511e-10, limit -5.0872556e-11)
+[INFO RMP-0061] Simulated annealing complete. No improvement over baseline (baseline composite=-1.928554e-09, best=-1.928554e-09); returning no-op.
+[INFO RMP-0062] SA returned: best_ops.size()=0 empty=YES
+[INFO RMP-0063] Resynthesis: SA found no improvement over baseline; design left unchanged.
+[INFO RMP-0068] Resynthesis end: WNS=-1.01745e-10 TNS=-6.87661e-09 viol=91/101
+>>> SA netlist change detected: sa_changed=NO  (cells_before=1018  cells_after=1018)
+
+>>> Running the check_placement -verbose
+
+
+===== AFTER resynth_annealing =====
+  WNS  =    -101.7451 ps   (-1.01745e-10 s)
+  TNS  =   -6876.6082 ps   (-6.87661e-09 s)
+  FEPs =           91        (Failing Endpoints)
+
+===== QoR DELTA (post-CTS pre-repair resynth_annealing) =====
+  WNS:     -101.7451 ps  ->     -101.7451 ps    delta =    +0.0000 ps  ( +0.00%)  UNCHANGED
+  TNS:    -6876.6077 ps  ->    -6876.6082 ps    delta =    -0.0004 ps  ( -0.00%)  REGRESSED
+  FEPs:           91     ->            91       delta =         +0     ( +0.00%)  UNCHANGED
+  TIME: 3678 ms
+  SA changed netlist: NO
+
+RESULT seed=50 pct=50 iters=10 sa_changed=NO wns_before_ps=-101.7451 wns_after_ps=-101.7451 tns_before_ps=-6876.6077 tns_after_ps=-6876.6082 viols_before=91 viols_after=91 wns_delta_ps=0.0000 tns_delta_ps=-0.0004 viols_delta=0 elapsed_ms=3678

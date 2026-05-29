@@ -1,0 +1,7 @@
+exp_group,design,method,seed,iters,initial_ops,revert_after,corner,temp_mode,baseline_wns_ps,baseline_tns_ps,final_wns_ps,final_tns_ps,runtime_ms,wns_delta_pct,tns_delta_pct,status
+E1_seed,gcd,original,42,90,5,none,fast,n/a,-430.88,-15641.01,-81.51,-2088.64,16787,81.1,86.6,ok
+E1_seed,gcd,improved,42,90,5,none,fast,auto,-430.88,-15641.01,-71.39,-2369.41,20924,83.4,84.9,ok
+E1_seed,gcd,original,189,90,5,none,fast,n/a,-430.88,-15641.01,-238.77,-8377.13,13091,44.6,46.4,ok
+E1_seed,gcd,improved,189,90,5,none,fast,auto,-430.88,-15641.01,-71.39,-2369.41,20294,83.4,84.9,ok
+E1_seed,gcd,original,777,90,5,none,fast,n/a,-430.88,-15641.01,-99.04,-3257.20,12777,77.0,79.2,ok
+E1_seed,gcd,improved,777,90,5,none,fast,auto,-430.88,-15641.01,-71.39,-2369.41,20419,83.4,84.9,ok

@@ -1,0 +1,1264 @@
+OpenROAD 26Q2-565-g927ca5dfef 
+Features included (+) or not (-): +GPU +GUI +Python
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+[WARNING STA-1212] ./asap7/asap7sc7p5t_SIMPLE_RVT_SS_nldm_211120.lib.gz line 13156, timing group from output port.
+[WARNING STA-1212] ./asap7/asap7sc7p5t_SIMPLE_RVT_SS_nldm_211120.lib.gz line 13189, timing group from output port.
+[WARNING STA-1212] ./asap7/asap7sc7p5t_SIMPLE_RVT_SS_nldm_211120.lib.gz line 13222, timing group from output port.
+[WARNING STA-1212] ./asap7/asap7sc7p5t_SIMPLE_RVT_SS_nldm_211120.lib.gz line 13255, timing group from output port.
+[WARNING STA-1212] ./asap7/asap7sc7p5t_SIMPLE_RVT_SS_nldm_211120.lib.gz line 13288, timing group from output port.
+[WARNING STA-1212] ./asap7/asap7sc7p5t_SIMPLE_RVT_SS_nldm_211120.lib.gz line 13321, timing group from output port.
+[WARNING STA-1212] ./asap7/asap7sc7p5t_SIMPLE_RVT_SS_nldm_211120.lib.gz line 13354, timing group from output port.
+[WARNING STA-1212] ./asap7/asap7sc7p5t_SIMPLE_RVT_SS_nldm_211120.lib.gz line 14748, timing group from output port.
+[WARNING STA-1212] ./asap7/asap7sc7p5t_SIMPLE_RVT_SS_nldm_211120.lib.gz line 14781, timing group from output port.
+[WARNING STA-1212] ./asap7/asap7sc7p5t_SIMPLE_RVT_SS_nldm_211120.lib.gz line 14814, timing group from output port.
+[WARNING STA-1212] ./asap7/asap7sc7p5t_SIMPLE_RVT_FF_nldm_211120.lib.gz line 13178, timing group from output port.
+[WARNING STA-1212] ./asap7/asap7sc7p5t_SIMPLE_RVT_FF_nldm_211120.lib.gz line 13211, timing group from output port.
+[WARNING STA-1212] ./asap7/asap7sc7p5t_SIMPLE_RVT_FF_nldm_211120.lib.gz line 13244, timing group from output port.
+[WARNING STA-1212] ./asap7/asap7sc7p5t_SIMPLE_RVT_FF_nldm_211120.lib.gz line 13277, timing group from output port.
+[WARNING STA-1212] ./asap7/asap7sc7p5t_SIMPLE_RVT_FF_nldm_211120.lib.gz line 13310, timing group from output port.
+[WARNING STA-1212] ./asap7/asap7sc7p5t_SIMPLE_RVT_FF_nldm_211120.lib.gz line 13343, timing group from output port.
+[WARNING STA-1212] ./asap7/asap7sc7p5t_SIMPLE_RVT_FF_nldm_211120.lib.gz line 13376, timing group from output port.
+[WARNING STA-1212] ./asap7/asap7sc7p5t_SIMPLE_RVT_FF_nldm_211120.lib.gz line 14772, timing group from output port.
+[WARNING STA-1212] ./asap7/asap7sc7p5t_SIMPLE_RVT_FF_nldm_211120.lib.gz line 14805, timing group from output port.
+[WARNING STA-1212] ./asap7/asap7sc7p5t_SIMPLE_RVT_FF_nldm_211120.lib.gz line 14838, timing group from output port.
+[INFO ODB-0227] LEF file: ./asap7/asap7_tech_1x_201209.lef, created 30 layers, 9 vias
+[INFO ODB-0227] LEF file: ./asap7/asap7sc7p5t_28_R_1x_220121a.lef, created 212 library cells
+[INFO ODB-0128] Design: sasc_top
+[INFO ODB-0130]     Created 30 pins.
+[INFO ODB-0131]     Created 937 components and 4355 component-terminals.
+[INFO ODB-0132]     Created 2 special nets and 1530 connections.
+[INFO ODB-0133]     Created 837 nets and 2466 connections.
+===== BASELINE (post-CTS pre-repair, before resynth_annealing) =====
+  WNS  =    -423.5547 ps   (-4.23555e-10 s)
+  TNS  =  -37851.3221 ps   (-3.78513e-08 s)
+  FEPs =          136        (Failing Endpoints)
+
+>>> Removing any existing fillers before annealing...
+
+
+>>> Running: resynth_annealing -percentage 20 -corner slow -seed 2345 -iters 10
+
+[INFO RMP-0236] Percentage filter: keeping top 20% = 24/124 most-violating endpoints (slack cutoff: -3.2797992e-10)
+[INFO RSZ-0100] Repair move sequence: UnbufferMove SizeUpMove SwapPinsMove BufferMove CloneMove SplitLoadMove 
+[INFO RSZ-0094] Found 136 endpoints with setup violations.
+[INFO RSZ-0099] Repairing 136 out of 136 (100.00%) violating endpoints...
+   Iter   | Removed | Resized | Inserted | Cloned |  Pin  |   Area   |    WNS   |   StTNS    |   EnTNS    |  Viol  |  Worst  
+          | Buffers |  Gates  | Buffers  |  Gates | Swaps |          |          |            |            | Endpts | St/EnPt 
+------------------------------------------------------------------------------------------------------------------------------
+       0* |       0 |       0 |        0 |      0 |     0 |    +0.0% | -423.555 |   -30312.7 |   -37851.3 |    136 | dout_o[0]
+[WARNING RSZ-0075] makeBufferedNet failed for driver rx_fifo.rp\[0\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver rx_fifo.rp\[0\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver place258/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver rx_fifo.rp\[0\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver rx_fifo.rp\[0\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver rx_fifo.rp\[0\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver rx_fifo.rp\[0\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver place258/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver rx_fifo.rp\[0\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver rx_fifo.rp\[0\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver place258/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver rx_fifo.rp\[0\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver place258/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver rx_fifo.rp\[0\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver place258/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver rx_fifo.rp\[0\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver place258/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver rx_fifo.rp\[0\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver place258/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver rx_fifo.rp\[0\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver rx_fifo.rp\[0\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver place258/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver rx_fifo.rp\[0\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver place258/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver rx_fifo.rp\[0\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver place258/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver rx_fifo.rp\[0\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver rx_fifo.rp\[0\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver rx_fifo.rp\[0\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver clone1/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver rx_fifo.rp\[0\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver clone1/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver rx_fifo.rp\[0\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver clone1/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver rx_fifo.rp\[0\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver clone1/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver rx_fifo.rp\[0\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver clone1/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver rx_fifo.rp\[0\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver rx_fifo.rp\[0\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver rx_fifo.rp\[0\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver clone1/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver rx_fifo.rp\[0\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver clone1/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver rx_fifo.rp\[0\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver clone1/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver rx_fifo.rp\[0\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver clone1/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver rx_fifo.rp\[0\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver clone1/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver rx_fifo.rp\[0\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver rx_fifo.rp\[0\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver rx_fifo.rp\[0\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver clone1/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver rx_fifo.rp\[0\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver clone1/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver rx_fifo.rp\[0\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver clone1/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver rx_fifo.rp\[0\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver clone1/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver rx_fifo.rp\[0\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver clone1/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver rx_fifo.rp\[0\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver rx_fifo.rp\[0\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver rx_fifo.rp\[0\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver clone1/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver rx_fifo.rp\[0\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver clone1/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver rx_fifo.rp\[0\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver clone1/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver rx_fifo.rp\[0\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver clone1/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver rx_fifo.rp\[0\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver clone1/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver rx_fifo.rp\[0\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver rx_fifo.rp\[0\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver rx_fifo.rp\[0\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver clone1/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver rx_fifo.rp\[0\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver clone1/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver rx_fifo.rp\[0\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver clone1/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver rx_fifo.rp\[0\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver clone1/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver rx_fifo.rp\[0\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver clone1/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver rx_fifo.rp\[0\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver place258/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver rx_fifo.rp\[0\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver place258/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver rx_fifo.rp\[0\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver rx_fifo.rp\[0\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver place258/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver rx_fifo.rp\[0\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver place258/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver rx_fifo.rp\[0\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver place258/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver tx_fifo.wp\[0\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver place232/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver place231/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver tx_fifo.wp\[0\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver place232/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver place231/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver _0722_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver tx_fifo.wp\[0\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver place232/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver place231/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver _0722_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver rx_fifo.wp\[0\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver rx_fifo.wp\[0\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _0662_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver place217/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver rx_fifo.wp\[0\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _0662_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver place217/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver rx_fifo.wp\[0\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _0662_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver place217/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver rx_fifo.wp\[0\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver rx_fifo.rp\[0\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _0832_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver rx_fifo.rp\[0\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _0832_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver place163/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver rx_fifo.rp\[0\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _0832_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver place163/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver rx_fifo.rp\[0\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _0832_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver place163/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver rx_fifo.wp\[0\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _0832_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver rx_fifo.wp\[0\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver place256/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver rx_fifo.wp\[0\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver place256/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1126_/CON
+[WARNING RSZ-0075] makeBufferedNet failed for driver rx_fifo.wp\[0\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _0832_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver place164/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver rx_fifo.wp\[0\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _0832_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver place164/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver rx_fifo.wp\[0\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _0832_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver place164/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver rx_fifo.wp\[0\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _0832_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver rx_fifo.wp\[0\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _0832_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver place166/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver rx_fifo.wp\[0\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _0832_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver place166/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver rx_fifo.wp\[0\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _0832_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver place166/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver rx_fifo.wp\[0\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _0832_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver rx_fifo.wp\[0\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _0832_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver place165/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver rx_fifo.wp\[0\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _0832_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver place165/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver rx_fifo.wp\[0\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _0832_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver place165/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver rx_fifo.wp\[0\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _0832_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver rx_fifo.wp\[0\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _0832_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver place163/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver rx_fifo.wp\[0\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _0832_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver place163/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver rx_fifo.wp\[0\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _0832_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver place166/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver rx_fifo.wp\[0\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _0832_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver place166/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver rx_fifo.wp\[0\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _0832_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver place164/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver rx_fifo.wp\[0\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _0832_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver place164/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver rx_fifo.wp\[0\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _0832_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver place165/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver rx_fifo.wp\[0\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _0832_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver place165/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver rx_fifo.wp\[0\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _0832_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver place163/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver rx_fifo.wp\[0\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _0832_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver place163/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver rx_fifo.wp\[0\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _0832_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver place163/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver rx_fifo.wp\[0\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _0832_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver place163/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver rx_fifo.wp\[0\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _0832_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver place164/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver rx_fifo.wp\[0\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _0832_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver place164/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver rx_fifo.wp\[0\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _0832_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver place164/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver rx_fifo.wp\[0\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _0832_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver place164/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver rx_fifo.wp\[0\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _0832_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver place165/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver rx_fifo.wp\[0\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _0832_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver place165/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver rx_fifo.wp\[0\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _0832_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver place166/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver rx_fifo.wp\[0\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _0832_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver place166/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver rx_fifo.wp\[0\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _0832_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver place166/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver rx_fifo.wp\[0\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _0832_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver place166/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver rx_fifo.wp\[0\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _0832_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver place166/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver rx_fifo.wp\[0\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _0832_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver place166/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver rx_fifo.wp\[1\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver rx_fifo.rp\[0\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _0662_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver rx_fifo.rp\[0\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _0662_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver _0836_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver rx_fifo.rp\[0\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _0662_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver _0836_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver place167/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver rx_fifo.rp\[0\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _0662_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver _0836_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver place167/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver rx_fifo.wp\[0\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _0832_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver place164/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver rx_fifo.wp\[0\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _0832_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver place164/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver rx_fifo.wp\[0\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _0832_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver place165/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver rx_fifo.wp\[0\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _0832_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver place165/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver rx_fifo.wp\[0\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _0832_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver place166/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver rx_fifo.wp\[0\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _0832_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver place166/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver rx_fifo.wp\[0\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _0832_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver place163/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver rx_fifo.wp\[0\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _0832_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver place163/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver rx_fifo.wp\[0\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _0832_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver place163/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver rx_fifo.wp\[0\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _0832_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver place163/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver rx_fifo.wp\[0\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _0832_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver place164/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver rx_fifo.wp\[0\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _0832_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver place164/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver rx_fifo.wp\[0\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _0832_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver place164/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver rx_fifo.wp\[0\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _0832_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver place164/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver rx_fifo.wp\[0\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _0832_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver place165/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver rx_fifo.wp\[0\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _0832_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver place165/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver rx_fifo.wp\[0\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _0832_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver place165/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver rx_fifo.wp\[0\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _0832_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver place165/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver rx_fifo.wp\[0\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _0832_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver place166/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver rx_fifo.wp\[0\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _0832_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver place166/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver rx_fifo.wp\[0\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _0832_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver place166/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver rx_fifo.wp\[0\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _0832_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver place166/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver rx_fifo.wp\[0\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _0832_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver place163/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver rx_fifo.wp\[0\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _0832_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver place163/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver rx_fifo.wp\[0\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _0832_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver rx_fifo.wp\[0\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _0832_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver rx_fifo.wp\[0\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _0832_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver rx_fifo.wp\[1\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver rx_fifo.wp\[1\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _0832_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver rx_fifo.wp\[1\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _0832_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver place165/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver rx_fifo.wp\[1\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _0832_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver place165/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver rx_fifo.wp\[1\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _0832_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver place163/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver rx_fifo.wp\[1\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _0832_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver place163/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver rx_fifo.wp\[1\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _0832_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver place164/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver rx_fifo.wp\[1\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _0832_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver place164/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver rx_fifo.wp\[1\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _0832_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver place165/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver rx_fifo.wp\[1\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _0832_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver place165/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver tx_fifo.wp\[0\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver place232/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver tx_fifo.wp\[0\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver place232/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver place231/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver tx_fifo.wp\[0\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver place232/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver place231/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver _0722_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver rx_fifo.wp\[0\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _0662_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver _0836_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver rx_fifo.wp\[0\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _0662_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver _0836_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver place167/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver rx_fifo.wp\[0\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _0662_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver _0836_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver place167/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver rx_fifo.wp\[0\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _0662_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver _0836_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver place167/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1066_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1066_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1067_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1066_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver tx_fifo.wp\[0\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver place232/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1067_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1066_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver tx_fifo.wp\[1\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver place230/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1131_/CON
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1067_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1066_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver tx_fifo.wp\[0\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver place232/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1131_/CON
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1067_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1066_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver tx_fifo.wp\[1\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver place230/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1131_/CON
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1067_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1066_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver tx_fifo.wp\[1\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver place230/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1131_/CON
+[WARNING RSZ-0075] makeBufferedNet failed for driver _0623_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1067_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1066_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver tx_fifo.wp\[1\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver place230/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1131_/CON
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1067_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1066_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver tx_fifo.wp\[1\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver place230/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1131_/CON
+[WARNING RSZ-0075] makeBufferedNet failed for driver _0623_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1067_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1066_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver tx_fifo.wp\[1\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver place230/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1131_/CON
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1067_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1066_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver tx_fifo.wp\[1\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver place230/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1131_/CON
+[WARNING RSZ-0075] makeBufferedNet failed for driver _0623_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1067_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1066_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver tx_fifo.wp\[1\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver place230/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1131_/CON
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1067_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1066_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver tx_fifo.wp\[1\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver place230/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1131_/CON
+[WARNING RSZ-0075] makeBufferedNet failed for driver _0623_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1067_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1066_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver tx_fifo.wp\[1\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver place230/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1131_/CON
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1067_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1066_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver tx_fifo.wp\[1\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver place230/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1131_/CON
+[WARNING RSZ-0075] makeBufferedNet failed for driver _0623_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1067_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1066_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver tx_fifo.wp\[1\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver place230/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1131_/CON
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1067_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1066_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver tx_fifo.wp\[1\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver place230/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1131_/CON
+[WARNING RSZ-0075] makeBufferedNet failed for driver _0623_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1067_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1066_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver tx_fifo.wp\[1\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver place230/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1131_/CON
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1067_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1066_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver tx_fifo.wp\[1\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver place230/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1131_/CON
+[WARNING RSZ-0075] makeBufferedNet failed for driver _0623_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1050_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1050_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver tx_fifo.wp\[1\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1051_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1050_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver tx_fifo.wp\[1\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver place230/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1129_/CON
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1051_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1050_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver tx_fifo.wp\[1\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver place230/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1129_/CON
+[WARNING RSZ-0075] makeBufferedNet failed for driver _0623_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1050_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver tx_fifo.wp\[1\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1051_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver place230/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1129_/CON
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1050_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1051_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver tx_fifo.wp\[1\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver place230/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1129_/CON
+[WARNING RSZ-0075] makeBufferedNet failed for driver _0623_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1050_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver tx_fifo.wp\[1\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1051_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver place230/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1129_/CON
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1050_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1051_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver tx_fifo.wp\[1\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver place230/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1129_/CON
+[WARNING RSZ-0075] makeBufferedNet failed for driver _0623_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1050_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver tx_fifo.wp\[1\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1051_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver place230/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1129_/CON
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1050_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1051_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver tx_fifo.wp\[1\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver place230/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1129_/CON
+[WARNING RSZ-0075] makeBufferedNet failed for driver _0623_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1050_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver tx_fifo.wp\[1\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1051_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver place230/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1129_/CON
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1050_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1051_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver tx_fifo.wp\[1\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver place230/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1129_/CON
+[WARNING RSZ-0075] makeBufferedNet failed for driver _0623_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1050_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver tx_fifo.wp\[1\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1051_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver place230/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1129_/CON
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1050_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1051_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver tx_fifo.wp\[1\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver place230/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1129_/CON
+[WARNING RSZ-0075] makeBufferedNet failed for driver _0623_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1067_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1066_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver tx_fifo.wp\[1\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver place230/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1131_/CON
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1067_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1066_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver tx_fifo.wp\[1\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver place230/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1131_/CON
+[WARNING RSZ-0075] makeBufferedNet failed for driver _0623_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1050_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver tx_fifo.wp\[1\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1051_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver place230/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1129_/CON
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1050_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1051_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver tx_fifo.wp\[1\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver place230/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1129_/CON
+[WARNING RSZ-0075] makeBufferedNet failed for driver _0623_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1050_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver tx_fifo.wp\[1\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1051_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver place230/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1129_/CON
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1050_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1051_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver tx_fifo.wp\[1\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver place230/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1129_/CON
+[WARNING RSZ-0075] makeBufferedNet failed for driver _0623_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1028_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1028_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1029_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1028_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver tx_fifo.wp\[0\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver place232/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1130_/CON
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1029_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1028_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver tx_fifo.wp\[0\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver place232/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1130_/CON
+[WARNING RSZ-0075] makeBufferedNet failed for driver _0626_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1028_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1029_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver tx_fifo.wp\[0\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver place232/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1130_/CON
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1028_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1029_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver tx_fifo.wp\[0\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver place232/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1130_/CON
+[WARNING RSZ-0075] makeBufferedNet failed for driver _0626_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1028_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1029_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver tx_fifo.wp\[0\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver place232/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1130_/CON
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1028_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1029_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver tx_fifo.wp\[0\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver place232/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1130_/CON
+[WARNING RSZ-0075] makeBufferedNet failed for driver _0626_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1028_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1029_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver tx_fifo.wp\[0\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver place232/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1130_/CON
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1028_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1029_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver tx_fifo.wp\[0\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver place232/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1130_/CON
+[WARNING RSZ-0075] makeBufferedNet failed for driver _0626_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1028_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1029_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver tx_fifo.wp\[0\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver place232/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1130_/CON
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1028_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1029_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver tx_fifo.wp\[0\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver place232/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1130_/CON
+[WARNING RSZ-0075] makeBufferedNet failed for driver _0626_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1028_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1029_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver tx_fifo.wp\[0\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver place232/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1130_/CON
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1028_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1029_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver tx_fifo.wp\[0\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver place232/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1130_/CON
+[WARNING RSZ-0075] makeBufferedNet failed for driver _0626_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1028_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1029_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver tx_fifo.wp\[0\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver place232/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1130_/CON
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1028_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1029_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver tx_fifo.wp\[0\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver place232/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1130_/CON
+[WARNING RSZ-0075] makeBufferedNet failed for driver _0626_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1028_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1029_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver tx_fifo.wp\[0\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver place232/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1130_/CON
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1028_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1029_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver tx_fifo.wp\[0\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver place232/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1130_/CON
+[WARNING RSZ-0075] makeBufferedNet failed for driver _0626_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1128_/SN
+[WARNING RSZ-0075] makeBufferedNet failed for driver tx_fifo.wp\[0\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1128_/SN
+[WARNING RSZ-0075] makeBufferedNet failed for driver tx_fifo.wp\[0\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1128_/SN
+[WARNING RSZ-0075] makeBufferedNet failed for driver tx_fifo.wp\[0\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver rx_fifo.rp\[0\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver rx_fifo.rp\[0\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver rx_fifo.rp\[0\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver clone1/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver rx_fifo.rp\[0\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver rx_fifo.rp\[0\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver clone21/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver rx_fifo.rp\[0\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver clone21/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver rx_fifo.rp\[0\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver clone21/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver place237/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver place237/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver place236/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver place237/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver _0744_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver tx_fifo.rp\[0\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver tx_fifo.rp\[0\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver place237/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver tx_fifo.rp\[0\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver place237/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver tx_fifo.rp\[0\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver place237/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver tx_fifo.rp\[0\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver place237/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver place236/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver tx_fifo.rp\[0\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver place237/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver place236/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver place237/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver _0744_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver tx_fifo.rp\[0\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver place237/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver tx_fifo.rp\[0\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver place237/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver place235/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver tx_fifo.rp\[0\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver place237/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver tx_fifo.rp\[0\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver place237/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver tx_fifo.rp\[0\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver place237/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver place235/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver tx_fifo.rp\[0\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver place237/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver place235/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver tx_fifo.rp\[0\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver place237/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver place235/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver tx_fifo.rp\[0\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver place237/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver tx_fifo.rp\[0\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver place237/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver tx_fifo.rp\[0\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver place237/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver place235/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver tx_fifo.rp\[0\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver place237/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver place235/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver tx_fifo.rp\[0\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver place237/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver place235/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver tx_fifo.rp\[0\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver place237/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver tx_fifo.rp\[0\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver place237/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver tx_fifo.rp\[0\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver place237/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver tx_fifo.rp\[0\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver place237/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver tx_fifo.rp\[0\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver place237/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver place235/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver tx_fifo.rp\[0\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver place237/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver place235/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver tx_fifo.rp\[0\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver place237/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver place235/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver tx_fifo.rp\[0\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver place237/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver tx_fifo.rp\[0\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver place237/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver place234/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver tx_fifo.rp\[0\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver place237/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver tx_fifo.rp\[0\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver place237/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver place234/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver tx_fifo.rp\[0\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver place237/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver place234/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver tx_fifo.rp\[0\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver place237/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver place234/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver tx_fifo.rp\[0\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver place237/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver place234/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver tx_fifo.rp\[0\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver place237/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver tx_fifo.rp\[0\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver place237/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver place234/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver tx_fifo.rp\[0\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver place237/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver place234/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver tx_fifo.rp\[0\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver place237/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver place234/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver tx_fifo.rp\[0\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver place237/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver tx_fifo.rp\[0\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver place237/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver tx_fifo.rp\[0\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver place237/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver place236/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver tx_fifo.rp\[0\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver place237/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver tx_fifo.rp\[0\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver place237/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver place236/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver tx_fifo.rp\[0\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver place237/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver place236/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver tx_fifo.rp\[0\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver place237/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver place236/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver tx_fifo.rp\[0\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver place237/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver place236/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver tx_fifo.rp\[0\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver place237/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver tx_fifo.rp\[0\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver place237/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver place236/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver tx_fifo.rp\[0\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver place237/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver place236/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver tx_fifo.rp\[0\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver place237/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver place236/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver shift_en$_DFF_P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver shift_en$_DFF_P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _0730_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver shift_en$_DFF_P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _0730_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver shift_en$_DFF_P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _0730_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver tx_bit_cnt\[0\]$_SDFFE_PN1P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _0627_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver tx_bit_cnt\[0\]$_SDFFE_PN1P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _0627_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1123_/CON
+[WARNING RSZ-0075] makeBufferedNet failed for driver tx_bit_cnt\[0\]$_SDFFE_PN1P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _0627_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1123_/CON
+[WARNING RSZ-0075] makeBufferedNet failed for driver tx_bit_cnt\[0\]$_SDFFE_PN1P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _0627_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1123_/CON
+[WARNING RSZ-0075] makeBufferedNet failed for driver tx_bit_cnt\[0\]$_SDFFE_PN1P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _0627_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1123_/CON
+[WARNING RSZ-0075] makeBufferedNet failed for driver rx_bit_cnt\[1\]$_SDFFE_PN1P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver place260/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver rx_bit_cnt\[1\]$_SDFFE_PN1P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver place260/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver rx_bit_cnt\[1\]$_SDFFE_PN1P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver place260/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver _0890_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver rx_bit_cnt\[1\]$_SDFFE_PN1P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver place260/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver _0890_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver rx_bit_cnt\[1\]$_SDFFE_PN1P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver place260/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver rx_bit_cnt\[1\]$_SDFFE_PN1P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver place260/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver _0890_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver tx_bit_cnt\[0\]$_SDFFE_PN1P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _0627_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver tx_bit_cnt\[0\]$_SDFFE_PN1P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _0627_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver shift_en$_DFF_P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver shift_en$_DFF_P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _0733_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver place201/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver rx_bit_cnt\[1\]$_SDFFE_PN1P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver rx_bit_cnt\[1\]$_SDFFE_PN1P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _0619_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1121_/CON
+[WARNING RSZ-0075] makeBufferedNet failed for driver rx_bit_cnt\[1\]$_SDFFE_PN1P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _0619_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1121_/CON
+[WARNING RSZ-0075] makeBufferedNet failed for driver rx_bit_cnt\[1\]$_SDFFE_PN1P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _0619_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1121_/CON
+[WARNING RSZ-0075] makeBufferedNet failed for driver rx_bit_cnt\[1\]$_SDFFE_PN1P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _0619_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1121_/CON
+[WARNING RSZ-0075] makeBufferedNet failed for driver _0732_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver _0732_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver load$_DFF_P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _0732_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver _0731_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver load$_DFF_P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _0732_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver _0731_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver load$_DFF_P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _0732_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver _0731_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver place171/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver load$_DFF_P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _0732_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver load$_DFF_P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _0732_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver _0731_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver load$_DFF_P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _0732_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver _0731_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver _0739_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver place197/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver load$_DFF_P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _0732_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver _0731_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver _0739_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver clone27/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver load$_DFF_P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _0732_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver _0731_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver _0739_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver clone27/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1011_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1128_/CON
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1128_/CON
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1012_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1011_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver tx_fifo.wp\[1\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1128_/CON
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1012_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1011_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver tx_fifo.wp\[1\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1128_/CON
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1012_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1011_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver tx_fifo.wp\[1\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1128_/CON
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1012_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1011_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver tx_fifo.wp\[1\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1128_/CON
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1012_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1011_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver tx_fifo.wp\[1\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1128_/CON
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1012_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1011_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver tx_fifo.wp\[1\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1128_/CON
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1012_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1011_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver tx_fifo.wp\[1\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1128_/CON
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1012_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1011_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver tx_fifo.wp\[1\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1128_/CON
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1012_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1011_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver tx_fifo.wp\[1\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1128_/CON
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1012_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1011_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver tx_fifo.wp\[1\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1128_/CON
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1012_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1011_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver tx_fifo.wp\[1\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1128_/CON
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1012_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1011_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver tx_fifo.wp\[1\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1128_/CON
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1012_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1011_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver tx_fifo.wp\[1\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1128_/CON
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1012_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1011_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver tx_fifo.wp\[1\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1128_/CON
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1012_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1011_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver tx_fifo.wp\[1\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1128_/CON
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1012_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver _1011_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver tx_fifo.wp\[1\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver rx_fifo.wp\[0\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _0662_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver place217/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver rx_fifo.wp\[0\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _0662_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver place217/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver shift_en$_DFF_P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver shift_en$_DFF_P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _0916_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver shift_en$_DFF_P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _0916_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver shift_en$_DFF_P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _0916_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver rx_fifo.rp\[0\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver rx_fifo.rp\[0\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver clone1/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver rx_fifo.rp\[0\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver rx_fifo.rp\[0\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver clone30/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver rx_fifo.rp\[0\]$_DFFE_PN0P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver clone30/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver _0876_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver rx_go$_DFF_P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver _0876_/Y
+[WARNING RSZ-0075] makeBufferedNet failed for driver rx_go$_DFF_P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver rxd_dly\[1\]$_DFF_P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver rxd_dly\[1\]$_DFF_P_/QN
+[WARNING RSZ-0075] makeBufferedNet failed for driver rxd_dly\[1\]$_DFF_P_/QN
+[WARNING RSZ-0075] message limit (1000) reached. This message will no longer print.
+     421* |       0 |      35 |        0 |     11 |    28 |    +1.7% | -413.062 |   -30301.9 |   -37881.8 |    136 | dout_o[2]
+    final |       0 |      43 |        0 |     11 |    28 |    +1.9% | -413.062 |   -30308.1 |   -37868.8 |    136 | dout_o[2]
+------------------------------------------------------------------------------------------------------------------------------
+[INFO RSZ-0051] Resized 43 instances: 43 up, 0 up match, 0 down, 0 VT
+[INFO RSZ-0043] Swapped pins on 28 instances.
+[INFO RSZ-0049] Cloned 11 instances.
+[WARNING RSZ-0062] Unable to repair all setup violations.
+[INFO DPL-0006] Core area: 238.51 um^2, Instances area: 110.81 um^2, Utilization: 46.5%
+[INFO DPL-0005] Diamond search max displacement: +/- 500 sites horizontally, +/- 100 rows vertically.
+[INFO DPL-1101] Legalizing using diamond search.
+setInitialGridCells()
+Movements Summary
+---------------------------------------
+Total cells:                      39
+Diamond Move Success:             39 (100.00%)
+Diamond Move Failure:              0
+Rip-up and replace Success:        0 (  0.00% of diamond failures)
+Rip-up and replace Failure:        0
+Total Placement Failures:          0
+---------------------------------------
+[INFO RMP-0254] Pre-SA repair_setup persisted: baseline WNS=-4.23555e-10 TNS=-3.78513e-08 viol=136/173 KWNS_mean=-4.13078e-10 (K=5) RMS_viol=2.86525e-10 -> WNS=-4.13062e-10 TNS=-3.78688e-08 viol=136/173 KWNS_mean=-4.13062e-10 (K=5) RMS_viol=2.86923e-10 (this is now SA's reference; SA will only accept candidates that improve on this).
+[INFO RMP-0059] Resynthesis start: WNS=-4.13062e-10 TNS=-3.78688e-08 viol=136/173 KWNS_mean=-4.13062e-10 (K=5) RMS_viol=2.86923e-10 original_composite=-7.124111e-10
+[INFO RMP-0221] Post-PnR capabilities: placement-legalizer=available, parasitic-estimator=available, wire-cap=0.0860 fF/um
+[INFO RMP-0224] SA evaluation: existing parasitics kept for unchanged nets (SPEF if loaded, otherwise set_wire_rc estimates); new-cell nets estimated incrementally per candidate (wire cap=0.0860 fF/um).
+Derived GENLIB library "asap7sc7p5t_AO_RVT_SS_nldm_211120" with 169 gates.
+[INFO RMP-0060] Baseline (original design): composite=-7.124111e-10, WNS=-4.13062e-10 TNS=-3.78688e-08 viol=136/173 KWNS_mean=-4.13062e-10 (K=5) RMS_viol=2.86923e-10
+[INFO RSZ-0100] Repair move sequence: UnbufferMove SizeUpMove SwapPinsMove BufferMove CloneMove SplitLoadMove 
+[INFO RSZ-0094] Found 136 endpoints with setup violations.
+[INFO RSZ-0099] Repairing 136 out of 136 (100.00%) violating endpoints...
+   Iter   | Removed | Resized | Inserted | Cloned |  Pin  |   Area   |    WNS   |   StTNS    |   EnTNS    |  Viol  |  Worst  
+          | Buffers |  Gates  | Buffers  |  Gates | Swaps |          |          |            |            | Endpts | St/EnPt 
+------------------------------------------------------------------------------------------------------------------------------
+       0* |       0 |       0 |        0 |      0 |     0 |    +0.0% | -500.071 |   -31852.7 |   -42164.1 |    136 | rx_fifo.mem\[1\]\[4\]$_DFFE_PP_/D
+     433* |       0 |      55 |        5 |      9 |    21 |    +2.1% | -422.848 |   -31236.1 |   -40182.1 |    136 | dout_o[0]
+    final |       0 |      58 |        5 |      9 |    22 |    +2.2% | -422.004 |   -31221.5 |   -40082.3 |    136 | dout_o[0]
+------------------------------------------------------------------------------------------------------------------------------
+[INFO RSZ-0045] Inserted 5 buffers, 5 to split loads.
+[INFO RSZ-0051] Resized 58 instances: 58 up, 0 up match, 0 down, 0 VT
+[INFO RSZ-0043] Swapped pins on 22 instances.
+[INFO RSZ-0049] Cloned 9 instances.
+[WARNING RSZ-0062] Unable to repair all setup violations.
+[INFO RMP-0052] Resynthesis: starting simulated annealing
+[INFO RMP-0053] Initial temp: 8.9071e-12, cooling α: 0.5550, revert_after: 10, initial composite: -7.213182e-10, WNS=-4.22004e-10 TNS=-4.00823e-08 viol=136/173 KWNS_mean=-4.19142e-10 (K=5) RMS_viol=3.06608e-10
+[INFO RSZ-0100] Repair move sequence: UnbufferMove SizeUpMove SwapPinsMove BufferMove CloneMove SplitLoadMove 
+[INFO RSZ-0094] Found 136 endpoints with setup violations.
+[INFO RSZ-0099] Repairing 136 out of 136 (100.00%) violating endpoints...
+   Iter   | Removed | Resized | Inserted | Cloned |  Pin  |   Area   |    WNS   |   StTNS    |   EnTNS    |  Viol  |  Worst  
+          | Buffers |  Gates  | Buffers  |  Gates | Swaps |          |          |            |            | Endpts | St/EnPt 
+------------------------------------------------------------------------------------------------------------------------------
+       0* |       0 |       0 |        0 |      0 |     0 |    +0.0% | -546.829 |   -32095.4 |   -42286.0 |    136 | rx_fifo.mem\[1\]\[4\]$_DFFE_PP_/D
+     447* |       0 |      68 |        4 |     16 |    17 |    +3.2% | -432.025 |   -31384.2 |   -40295.9 |    136 | rx_fifo.mem\[2\]\[5\]$_DFFE_PP_/D
+    final |       0 |      76 |        4 |     16 |    27 |    +3.4% | -432.025 |   -31370.4 |   -40229.3 |    136 | rx_fifo.mem\[2\]\[5\]$_DFFE_PP_/D
+------------------------------------------------------------------------------------------------------------------------------
+[INFO RSZ-0045] Inserted 4 buffers, 4 to split loads.
+[INFO RSZ-0051] Resized 76 instances: 76 up, 0 up match, 0 down, 0 VT
+[INFO RSZ-0043] Swapped pins on 27 instances.
+[INFO RSZ-0049] Cloned 16 instances.
+[WARNING RSZ-0062] Unable to repair all setup violations.
+[INFO RSZ-0100] Repair move sequence: UnbufferMove SizeUpMove SwapPinsMove BufferMove CloneMove SplitLoadMove 
+[INFO RSZ-0094] Found 136 endpoints with setup violations.
+[INFO RSZ-0099] Repairing 136 out of 136 (100.00%) violating endpoints...
+   Iter   | Removed | Resized | Inserted | Cloned |  Pin  |   Area   |    WNS   |   StTNS    |   EnTNS    |  Viol  |  Worst  
+          | Buffers |  Gates  | Buffers  |  Gates | Swaps |          |          |            |            | Endpts | St/EnPt 
+------------------------------------------------------------------------------------------------------------------------------
+       0* |       0 |       0 |        0 |      0 |     0 |    +0.0% | -500.071 |   -31852.7 |   -42164.1 |    136 | rx_fifo.mem\[1\]\[4\]$_DFFE_PP_/D
+     433* |       0 |      56 |        5 |      9 |    21 |    +2.1% | -422.848 |   -31221.6 |   -40183.6 |    136 | dout_o[0]
+    final |       0 |      59 |        5 |      9 |    22 |    +2.2% | -422.004 |   -31207.0 |   -40083.8 |    136 | dout_o[0]
+------------------------------------------------------------------------------------------------------------------------------
+[INFO RSZ-0045] Inserted 5 buffers, 5 to split loads.
+[INFO RSZ-0051] Resized 59 instances: 59 up, 0 up match, 0 down, 0 VT
+[INFO RSZ-0043] Swapped pins on 22 instances.
+[INFO RSZ-0049] Cloned 9 instances.
+[WARNING RSZ-0062] Unable to repair all setup violations.
+[INFO RSZ-0100] Repair move sequence: UnbufferMove SizeUpMove SwapPinsMove BufferMove CloneMove SplitLoadMove 
+[INFO RSZ-0094] Found 136 endpoints with setup violations.
+[INFO RSZ-0099] Repairing 136 out of 136 (100.00%) violating endpoints...
+   Iter   | Removed | Resized | Inserted | Cloned |  Pin  |   Area   |    WNS   |   StTNS    |   EnTNS    |  Viol  |  Worst  
+          | Buffers |  Gates  | Buffers  |  Gates | Swaps |          |          |            |            | Endpts | St/EnPt 
+------------------------------------------------------------------------------------------------------------------------------
+       0* |       0 |       0 |        0 |      0 |     0 |    +0.0% | -500.071 |   -31852.7 |   -42164.1 |    136 | rx_fifo.mem\[1\]\[4\]$_DFFE_PP_/D
+     433* |       0 |      56 |        5 |      9 |    21 |    +2.1% | -422.848 |   -31221.6 |   -40183.6 |    136 | dout_o[0]
+    final |       0 |      59 |        5 |      9 |    22 |    +2.2% | -422.004 |   -31207.0 |   -40083.8 |    136 | dout_o[0]
+------------------------------------------------------------------------------------------------------------------------------
+[INFO RSZ-0045] Inserted 5 buffers, 5 to split loads.
+[INFO RSZ-0051] Resized 59 instances: 59 up, 0 up match, 0 down, 0 VT
+[INFO RSZ-0043] Swapped pins on 22 instances.
+[INFO RSZ-0049] Cloned 9 instances.
+[WARNING RSZ-0062] Unable to repair all setup violations.
+[INFO RSZ-0100] Repair move sequence: UnbufferMove SizeUpMove SwapPinsMove BufferMove CloneMove SplitLoadMove 
+[INFO RSZ-0094] Found 136 endpoints with setup violations.
+[INFO RSZ-0099] Repairing 136 out of 136 (100.00%) violating endpoints...
+   Iter   | Removed | Resized | Inserted | Cloned |  Pin  |   Area   |    WNS   |   StTNS    |   EnTNS    |  Viol  |  Worst  
+          | Buffers |  Gates  | Buffers  |  Gates | Swaps |          |          |            |            | Endpts | St/EnPt 
+------------------------------------------------------------------------------------------------------------------------------
+       0* |       0 |       0 |        0 |      0 |     0 |    +0.0% | -485.654 |   -31310.6 |   -39894.7 |    136 | rx_fifo.mem\[1\]\[5\]$_DFFE_PP_/D
+     420* |       0 |      13 |        0 |      6 |    17 |    +1.1% | -423.261 |   -30655.7 |   -38527.4 |    136 | dout_o[2]
+     420+ |       0 |      13 |        0 |      6 |    17 |    +1.1% | -423.261 |   -30655.7 |   -38527.4 |    136 | dout_o[2]
+    final |       0 |      14 |        0 |      6 |    17 |    +1.1% | -423.261 |   -30655.3 |   -38525.3 |    136 | dout_o[2]
+------------------------------------------------------------------------------------------------------------------------------
+[INFO RSZ-0051] Resized 14 instances: 14 up, 0 up match, 0 down, 0 VT
+[INFO RSZ-0043] Swapped pins on 17 instances.
+[INFO RSZ-0049] Cloned 6 instances.
+[WARNING RSZ-0062] Unable to repair all setup violations.
+[INFO RSZ-0100] Repair move sequence: UnbufferMove SizeUpMove SwapPinsMove BufferMove CloneMove SplitLoadMove 
+[INFO RSZ-0094] Found 136 endpoints with setup violations.
+[INFO RSZ-0099] Repairing 136 out of 136 (100.00%) violating endpoints...
+   Iter   | Removed | Resized | Inserted | Cloned |  Pin  |   Area   |    WNS   |   StTNS    |   EnTNS    |  Viol  |  Worst  
+          | Buffers |  Gates  | Buffers  |  Gates | Swaps |          |          |            |            | Endpts | St/EnPt 
+------------------------------------------------------------------------------------------------------------------------------
+       0* |       0 |       0 |        0 |      0 |     0 |    +0.0% | -485.654 |   -31310.6 |   -39894.7 |    136 | rx_fifo.mem\[1\]\[5\]$_DFFE_PP_/D
+     420* |       0 |      13 |        0 |      6 |    17 |    +1.1% | -423.261 |   -30655.7 |   -38527.4 |    136 | dout_o[2]
+     420+ |       0 |      13 |        0 |      6 |    17 |    +1.1% | -423.261 |   -30655.7 |   -38527.4 |    136 | dout_o[2]
+    final |       0 |      14 |        0 |      6 |    17 |    +1.1% | -423.261 |   -30655.3 |   -38525.3 |    136 | dout_o[2]
+------------------------------------------------------------------------------------------------------------------------------
+[INFO RSZ-0051] Resized 14 instances: 14 up, 0 up match, 0 down, 0 VT
+[INFO RSZ-0043] Swapped pins on 17 instances.
+[INFO RSZ-0049] Cloned 6 instances.
+[WARNING RSZ-0062] Unable to repair all setup violations.
+[INFO RSZ-0100] Repair move sequence: UnbufferMove SizeUpMove SwapPinsMove BufferMove CloneMove SplitLoadMove 
+[INFO RSZ-0094] Found 136 endpoints with setup violations.
+[INFO RSZ-0099] Repairing 136 out of 136 (100.00%) violating endpoints...
+   Iter   | Removed | Resized | Inserted | Cloned |  Pin  |   Area   |    WNS   |   StTNS    |   EnTNS    |  Viol  |  Worst  
+          | Buffers |  Gates  | Buffers  |  Gates | Swaps |          |          |            |            | Endpts | St/EnPt 
+------------------------------------------------------------------------------------------------------------------------------
+       0* |       0 |       0 |        0 |      0 |     0 |    +0.0% | -481.093 |   -31286.4 |   -39813.0 |    136 | rx_fifo.mem\[1\]\[5\]$_DFFE_PP_/D
+     423* |       0 |      16 |        0 |      6 |    21 |    +1.2% | -424.295 |   -30629.6 |   -38422.4 |    136 | dout_o[2]
+    final |       0 |      17 |        0 |      6 |    22 |    +1.2% | -424.295 |   -30629.1 |   -38406.7 |    136 | dout_o[2]
+------------------------------------------------------------------------------------------------------------------------------
+[INFO RSZ-0051] Resized 17 instances: 17 up, 0 up match, 0 down, 0 VT
+[INFO RSZ-0043] Swapped pins on 22 instances.
+[INFO RSZ-0049] Cloned 6 instances.
+[WARNING RSZ-0062] Unable to repair all setup violations.
+[INFO RSZ-0100] Repair move sequence: UnbufferMove SizeUpMove SwapPinsMove BufferMove CloneMove SplitLoadMove 
+[INFO RSZ-0094] Found 136 endpoints with setup violations.
+[INFO RSZ-0099] Repairing 136 out of 136 (100.00%) violating endpoints...
+   Iter   | Removed | Resized | Inserted | Cloned |  Pin  |   Area   |    WNS   |   StTNS    |   EnTNS    |  Viol  |  Worst  
+          | Buffers |  Gates  | Buffers  |  Gates | Swaps |          |          |            |            | Endpts | St/EnPt 
+------------------------------------------------------------------------------------------------------------------------------
+       0* |       0 |       0 |        0 |      0 |     0 |    +0.0% | -485.654 |   -31310.6 |   -39894.7 |    136 | rx_fifo.mem\[1\]\[5\]$_DFFE_PP_/D
+     420* |       0 |      13 |        0 |      6 |    17 |    +1.1% | -423.261 |   -30655.7 |   -38527.4 |    136 | dout_o[2]
+     420+ |       0 |      13 |        0 |      6 |    17 |    +1.1% | -423.261 |   -30655.7 |   -38527.4 |    136 | dout_o[2]
+    final |       0 |      14 |        0 |      6 |    17 |    +1.1% | -423.261 |   -30655.3 |   -38525.3 |    136 | dout_o[2]
+------------------------------------------------------------------------------------------------------------------------------
+[INFO RSZ-0051] Resized 14 instances: 14 up, 0 up match, 0 down, 0 VT
+[INFO RSZ-0043] Swapped pins on 17 instances.
+[INFO RSZ-0049] Cloned 6 instances.
+[WARNING RSZ-0062] Unable to repair all setup violations.
+[INFO RSZ-0100] Repair move sequence: UnbufferMove SizeUpMove SwapPinsMove BufferMove CloneMove SplitLoadMove 
+[INFO RSZ-0094] Found 136 endpoints with setup violations.
+[INFO RSZ-0099] Repairing 136 out of 136 (100.00%) violating endpoints...
+   Iter   | Removed | Resized | Inserted | Cloned |  Pin  |   Area   |    WNS   |   StTNS    |   EnTNS    |  Viol  |  Worst  
+          | Buffers |  Gates  | Buffers  |  Gates | Swaps |          |          |            |            | Endpts | St/EnPt 
+------------------------------------------------------------------------------------------------------------------------------
+       0* |       0 |       0 |        0 |      0 |     0 |    +0.0% | -485.654 |   -31310.6 |   -39894.7 |    136 | rx_fifo.mem\[1\]\[5\]$_DFFE_PP_/D
+     420* |       0 |      13 |        0 |      6 |    17 |    +1.1% | -423.261 |   -30655.7 |   -38527.4 |    136 | dout_o[2]
+     420+ |       0 |      13 |        0 |      6 |    17 |    +1.1% | -423.261 |   -30655.7 |   -38527.4 |    136 | dout_o[2]
+    final |       0 |      14 |        0 |      6 |    17 |    +1.1% | -423.261 |   -30655.3 |   -38525.3 |    136 | dout_o[2]
+------------------------------------------------------------------------------------------------------------------------------
+[INFO RSZ-0051] Resized 14 instances: 14 up, 0 up match, 0 down, 0 VT
+[INFO RSZ-0043] Swapped pins on 17 instances.
+[INFO RSZ-0049] Cloned 6 instances.
+[WARNING RSZ-0062] Unable to repair all setup violations.
+[INFO RSZ-0100] Repair move sequence: UnbufferMove SizeUpMove SwapPinsMove BufferMove CloneMove SplitLoadMove 
+[INFO RSZ-0094] Found 136 endpoints with setup violations.
+[INFO RSZ-0099] Repairing 136 out of 136 (100.00%) violating endpoints...
+   Iter   | Removed | Resized | Inserted | Cloned |  Pin  |   Area   |    WNS   |   StTNS    |   EnTNS    |  Viol  |  Worst  
+          | Buffers |  Gates  | Buffers  |  Gates | Swaps |          |          |            |            | Endpts | St/EnPt 
+------------------------------------------------------------------------------------------------------------------------------
+       0* |       0 |       0 |        0 |      0 |     0 |    +0.0% | -485.654 |   -31310.6 |   -39894.7 |    136 | rx_fifo.mem\[1\]\[5\]$_DFFE_PP_/D
+     420* |       0 |      13 |        0 |      6 |    17 |    +1.1% | -423.261 |   -30655.7 |   -38527.4 |    136 | dout_o[2]
+     420+ |       0 |      13 |        0 |      6 |    17 |    +1.1% | -423.261 |   -30655.7 |   -38527.4 |    136 | dout_o[2]
+    final |       0 |      14 |        0 |      6 |    17 |    +1.1% | -423.261 |   -30655.3 |   -38525.3 |    136 | dout_o[2]
+------------------------------------------------------------------------------------------------------------------------------
+[INFO RSZ-0051] Resized 14 instances: 14 up, 0 up match, 0 down, 0 VT
+[INFO RSZ-0043] Swapped pins on 17 instances.
+[INFO RSZ-0049] Cloned 6 instances.
+[WARNING RSZ-0062] Unable to repair all setup violations.
+[INFO RMP-0054] Iter 10/10 T=4.4536e-14 best composite=-7.124111e-10 best WNS=-4.130616e-10
+[INFO RSZ-0100] Repair move sequence: UnbufferMove SizeUpMove SwapPinsMove BufferMove CloneMove SplitLoadMove 
+[INFO RSZ-0094] Found 136 endpoints with setup violations.
+[INFO RSZ-0099] Repairing 136 out of 136 (100.00%) violating endpoints...
+   Iter   | Removed | Resized | Inserted | Cloned |  Pin  |   Area   |    WNS   |   StTNS    |   EnTNS    |  Viol  |  Worst  
+          | Buffers |  Gates  | Buffers  |  Gates | Swaps |          |          |            |            | Endpts | St/EnPt 
+------------------------------------------------------------------------------------------------------------------------------
+       0* |       0 |       0 |        0 |      0 |     0 |    +0.0% | -673.018 |   -32356.0 |   -46687.5 |    136 | rx_fifo.mem\[1\]\[4\]$_DFFE_PP_/D
+     415* |       0 |      18 |        0 |      3 |    16 |    +0.5% | -426.618 |   -30935.8 |   -39534.6 |    136 | dout_o[2]
+    final |       0 |      18 |        0 |      3 |    16 |    +0.5% | -426.618 |   -30935.8 |   -39534.6 |    136 | dout_o[2]
+------------------------------------------------------------------------------------------------------------------------------
+[INFO RSZ-0051] Resized 18 instances: 18 up, 0 up match, 0 down, 0 VT
+[INFO RSZ-0043] Swapped pins on 16 instances.
+[INFO RSZ-0049] Cloned 3 instances.
+[WARNING RSZ-0062] Unable to repair all setup violations.
+[INFO RMP-0061] Simulated annealing complete. No improvement over baseline (baseline composite=-7.124111e-10, best=-7.124111e-10); returning no-op.
+[INFO RMP-0062] SA returned: best_ops.size()=0 empty=YES
+[INFO RMP-0063] Resynthesis: SA found no improvement over baseline; design left unchanged.
+[INFO RMP-0068] Resynthesis end: WNS=-4.13062e-10 TNS=-3.78688e-08 viol=136/173 KWNS_mean=-4.13062e-10 (K=5) RMS_viol=2.86923e-10
+>>> SA netlist change detected: sa_changed=YES  (cells_before=937  cells_after=948)
+
+>>> Running the check_placement -verbose
+
+
+===== AFTER resynth_annealing =====
+  WNS  =    -413.0616 ps   (-4.13062e-10 s)
+  TNS  =  -37868.7872 ps   (-3.78688e-08 s)
+  FEPs =          136        (Failing Endpoints)
+
+===== QoR DELTA (post-CTS pre-repair resynth_annealing) =====
+  WNS:     -423.5547 ps  ->     -413.0616 ps    delta =   +10.4931 ps  ( +2.48%)  IMPROVED
+  TNS:   -37851.3221 ps  ->   -37868.7872 ps    delta =   -17.4651 ps  ( -0.05%)  REGRESSED
+  FEPs:          136     ->           136       delta =         +0     ( +0.00%)  UNCHANGED
+  TIME: 37539 ms
+  SA changed netlist: YES
+
+RESULT seed=2345 pct=20 iters=10 sa_changed=YES wns_before_ps=-423.5547 wns_after_ps=-413.0616 tns_before_ps=-37851.3221 tns_after_ps=-37868.7872 viols_before=136 viols_after=136 wns_delta_ps=10.4931 tns_delta_ps=-17.4651 viols_delta=0 elapsed_ms=37539

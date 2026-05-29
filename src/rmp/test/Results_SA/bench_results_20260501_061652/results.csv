@@ -1,0 +1,17 @@
+exp_group,design,method,seed,iters,initial_ops,revert_after,corner,temp_mode,baseline_wns_ps,baseline_tns_ps,final_wns_ps,final_tns_ps,runtime_ms,wns_delta_pct,tns_delta_pct,status
+E1_seed,gcd,original,42,90,5,none,fast,n/a,-275.95,-10818.46,-330.49,-13081.10,13935,-19.8,-20.9,ok
+E1_seed,gcd,improved,42,90,5,none,fast,auto,-275.95,-10818.46,-375.48,-15490.29,17289,-36.1,-43.2,ok
+E1_seed,gcd,original,189,90,5,none,fast,n/a,-275.95,-10818.46,-346.02,-12382.06,13843,-25.4,-14.5,ok
+E1_seed,gcd,improved,189,90,5,none,fast,auto,-275.95,-10818.46,-375.48,-15490.29,14564,-36.1,-43.2,ok
+E1_seed,gcd,original,777,90,5,none,fast,n/a,-275.95,-10818.46,-334.87,-12894.91,14628,-21.4,-19.2,ok
+E1_seed,gcd,improved,777,90,5,none,fast,auto,-275.95,-10818.46,-375.48,-15490.29,16238,-36.1,-43.2,ok
+E1_seed,gcd,original,1234,90,5,none,fast,n/a,-275.95,-10818.46,-330.48,-14152.81,12530,-19.8,-30.8,ok
+E1_seed,gcd,improved,1234,90,5,none,fast,auto,-275.95,-10818.46,-375.48,-15490.29,17515,-36.1,-43.2,ok
+E1_seed,gcd,original,9999,90,5,none,fast,n/a,-275.95,-10818.46,-326.77,-12444.30,13463,-18.4,-15.0,ok
+E1_seed,gcd,improved,9999,90,5,none,fast,auto,-275.95,-10818.46,-375.48,-15490.29,14518,-36.1,-43.2,ok
+E2_iters,gcd,original,42,20,5,none,fast,n/a,-275.95,-10818.46,-441.73,-20182.60,3515,-60.1,-86.6,ok
+E2_iters,gcd,improved,42,20,5,none,fast,auto,-275.95,-10818.46,-375.48,-15490.29,5803,-36.1,-43.2,ok
+E2_iters,gcd,original,42,30,5,none,fast,n/a,-275.95,-10818.46,-353.38,-15438.41,5028,-28.1,-42.7,ok
+E2_iters,gcd,improved,42,30,5,none,fast,auto,-275.95,-10818.46,-375.48,-15490.29,8050,-36.1,-43.2,ok
+E2_iters,gcd,original,42,60,5,none,fast,n/a,-275.95,-10818.46,-353.38,-15438.41,10159,-28.1,-42.7,ok
+E2_iters,gcd,improved,42,60,5,none,fast,auto,-275.95,-10818.46,-375.48,-15490.29,13456,-36.1,-43.2,ok

@@ -1,0 +1,16 @@
+============================================= SUMMARY UART RESULTS =============================================
+seed  pct  iters  wns_before_ps  wns_after_ps  wns_delta_ps  tns_before_ps  tns_after_ps  tns_delta_ps  viols_before  viols_after  viols_delta  sa_changed  elapsed_ms
+2345  10   1000   -225.6105      -192.5235     33.0869       -13062.0723    -12043.0004   1019.0719     79            79           0            YES         1535574
+2345  15   1000   -225.6105      -178.8052     46.8053       -13062.0723    -11987.8569   1074.2154     79            79           0            YES         3503466
+2345  20   1000   -225.6105      -188.8186     36.7919       -13062.0723    -12147.7193   914.3530      79            79           0            YES         3864800
+
+Mean over 3 runs: WNS delta = +38.8947 ps | TNS delta = +1002.5468 ps | FEP delta = +0.0 | SA changed = 3/3 (100%)
+
+
+============================================= SUMMARY GCD RESULTS =============================================
+seed  pct  iters  wns_before_ps  wns_after_ps  wns_delta_ps  tns_before_ps  tns_after_ps  tns_delta_ps  viols_before  viols_after  viols_delta  sa_changed  elapsed_ms
+2345  10   1000   -361.6719      -337.6160     24.0559       -15435.7718    -13748.7115   1687.0603     53            51           -2           YES         2121074
+2345  15   1000   -361.6719      -317.0547     44.6173       -15435.7718    -12403.5120   3032.2598     53            51           -2           YES         1955744
+2345  20   1000   -361.6719      -316.8210     44.8510       -15435.7718    -12286.0140   3149.7578     53            52           -1           YES         2676259
+
+Mean over 3 runs: WNS delta = +37.8414 ps | TNS delta = +2623.0260 ps | FEP delta = -1.7 | SA changed = 3/3 (100%)

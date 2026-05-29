@@ -1,0 +1,26 @@
+[INFO ODB-0227] LEF file: Nangate45/Nangate45.lef, created 22 layers, 27 vias, 135 library cells
+[INFO ODB-0128] Design: gcd
+[INFO ODB-0130]     Created 54 pins.
+[INFO ODB-0131]     Created 571 components and 2554 component-terminals.
+[INFO ODB-0132]     Created 5 special nets and 1142 connections.
+[INFO ODB-0133]     Created 528 nets and 1412 connections.
+[WARNING STA-0441] set_input_delay relative to a clock defined on the same port/pin not allowed.
+-- Before --
+wns max -0.21
+tns max -5.57
+-- After restructure_iterative --
+[INFO RMP-0204] Iterative: 32 violating endpoints.
+[WARNING CUT-0021] Leakage power doesn't exist for cell LOGIC0_X1
+[WARNING CUT-0021] Leakage power doesn't exist for cell LOGIC1_X1
+Derived GENLIB library "NangateOpenCellLibrary" with 92 gates.
+The cell delays are multiplied by the factor: <num_fanins> ^ (0.20).
+[INFO RMP-0201] Iterative: start. initial worst_slack = -1.9658317e-10
+The cell delays are multiplied by the factor: <num_fanins> ^ (0.20).
+The cell delays are multiplied by the factor: <num_fanins> ^ (0.20).
+The cell delays are multiplied by the factor: <num_fanins> ^ (0.20).
+The cell delays are multiplied by the factor: <num_fanins> ^ (0.20).
+The cell delays are multiplied by the factor: <num_fanins> ^ (0.20).
+The cell delays are multiplied by the factor: <num_fanins> ^ (0.20).
+[INFO RMP-0203] Iterative: done. final worst_slack = -1.9658317e-10
+wns max -0.20
+tns max -6.59

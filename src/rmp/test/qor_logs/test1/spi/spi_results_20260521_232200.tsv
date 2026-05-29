@@ -1,0 +1,4 @@
+seed	pct	iters	wns_before_ps	wns_after_ps	wns_delta_ps	tns_before_ps	tns_after_ps	tns_delta_ps	viols_before	viols_after	viols_delta	sa_changed	elapsed_ms
+2345	10	1000	-354.4924	-352.4881	2.0043	-9046.6772	-8983.6929	62.9843	32	32	0	YES	373159
+2345	15	1000	-354.4924	-352.4881	2.0043	-9046.6772	-8983.6929	62.9843	32	32	0	YES	338927
+2345	20	1000	-354.4924	-352.4881	2.0043	-9046.6772	-8983.6929	62.9843	32	32	0	YES	330083

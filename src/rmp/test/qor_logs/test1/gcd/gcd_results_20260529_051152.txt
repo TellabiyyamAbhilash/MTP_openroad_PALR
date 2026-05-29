@@ -1,0 +1,6 @@
+
+============================================= SUMMARY GCD RESULTS =============================================
+seed  pct  iters  wns_before_ps  wns_after_ps  wns_delta_ps  tns_before_ps  tns_after_ps  tns_delta_ps  viols_before  viols_after  viols_delta  sa_changed  elapsed_ms
+5465  100  2000   -361.6719      -320.0857     41.5862       -15435.7718    -10280.9699   5154.8019     53            51           -2           YES         8154254
+
+Mean over 1 runs: WNS delta = +41.5862 ps | TNS delta = +5154.8019 ps | FEP delta = -2.0 | SA changed = 1/1 (100%)
